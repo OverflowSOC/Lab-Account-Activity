@@ -168,7 +168,7 @@ Query: index=identity EventCode=4732
 
 <img width="648" height="171" alt="11" src="https://github.com/user-attachments/assets/5b81931d-c7b5-4a4d-96f6-b4f33a6b659d" />
 
-We have a total of 24 events – looking at the first event at the top. This can be read by looking at the Subject, where the Account Name of Administrator added the Member blank to the Builtin group named Remote Desktop Users.
+We have a total of 24 events; looking at the first event at the top. This can be read by looking at the Subject, where the Account Name of Administrator added the Member blank to the Builtin group named Remote Desktop Users.
 
 
 <img width="638" height="432" alt="12" src="https://github.com/user-attachments/assets/b0a720d6-ce68-4204-861e-b7e30d412e42" />

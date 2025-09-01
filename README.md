@@ -160,7 +160,8 @@ Query: index=identity EventCode=4724 sql_admin administrator
 
 We see 1 event that occurred on 2024-02-11 16:11:14 where an attempt was made to reset an account’s password. Under Subject, we see the account administrator trying to reset the target account’s password, which is sql_admin on MYPC01.
 
-<img width="695" height="463" alt="10" src="https://github.com/user-attachments/assets/db471a30-373b-496b-a7de-b9387ef4105d" 
+<img width="695" height="463" alt="10" src="https://github.com/user-attachments/assets/db471a30-373b-496b-a7de-b9387ef4105d"  />
+
 
   To check what groups the newly created account was added to, we can look at the Event ID 4732 or by looking at process creations using the Event ID 1 for Sysmon or Event Code 4688 under Security for Windows to view command line arguments as this may contain activities related to group modifications. Earlier, we saw that the administrator user ran a net command to add the sql_admin account to the local group Administrators. We will search for only EventCode 4732 to see what groups the newly account was added to.
 Query: index=identity EventCode=4732
